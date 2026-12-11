@@ -183,8 +183,7 @@
 .card.final-mode #answers,
 .card.final-mode #answerAction,
 .card.final-mode #result,
-.card.final-mode .summary,
-.card.final-mode .footer-note {
+.card.final-mode .summary {
   display: none !important;
 }
 

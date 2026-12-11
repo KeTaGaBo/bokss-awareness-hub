@@ -1,0 +1,905 @@
+{
+  "ui": {
+    "zh-HK": {
+      "badge": "私隱與防騙教育",
+      "siteTitle": "當你的資料不在你手上",
+      "heroSubtitle": "服務供應商發生資安事故時，普通用戶如何自保？",
+      "intro": "你每天使用的服務，可能保存了你的姓名、電話、地址、身份、付款、健康、位置或使用紀錄。當服務供應商發生資安事故，風險不一定即時出現，也不一定只影響該個帳戶。本測驗不針對任何一宗事故，而是透過一般生活情境，幫助你認識資料外洩後的連鎖風險，並學習在未來遇到未知情況時，如何冷靜查證、保護帳戶及持續監察。記住五步：認、停、查、守、察。",
+      "prev": "上一題",
+      "next": "下一題",
+      "scoreLabel": "目前得分",
+      "footer": "認．停．查．守．察",
+      "correctLabel": "✅ 正確！",
+      "wrongLabel": "❌ 錯誤。",
+      "reminderLabel": "⚠️ 自保提醒",
+      "loadError": "❌ 載入題目失敗，請稍後再試。",
+      "questionLabel": "第 {current} 題 / 共 {total} 題",
+      "finish": "完成測驗",
+      "restart": "重新開始",
+      "resultTitle": "你的結果",
+      "langLabel": "Language / 語言 / 语言",
+      "checkAnswer": "提交答案",
+      "singleLabel": "單選題",
+      "multipleLabel": "多選題",
+      "singleHint": "請選出 1 個最合適答案。",
+      "multipleHint": "本題可選多項，需全部選對才算正確。",
+      "selectAtLeastOne": "請先選擇至少一個答案。",
+      "scenarioLabelDefault": "情境說明",
+      "answerBeforeNext": "請先回答本題才可進入下一題。",
+      "levelLabel": "獎牌等級",
+      "restartQuiz": "再試一次",
+      "copyLink": "複製測驗連結",
+      "copied": "📋 連結已成功複製！",
+      "shareTitle": "分享結果",
+      "shareText": "邀請家人朋友一起測試，看看大家能否冷靜應對資料外洩！",
+      "levels": {
+        "perfect": "🥇 金牌・私隱守護者",
+        "pass70": "🥈 銀牌・應對有方",
+        "below70": "🥉 銅牌・開始警覺"
+      }
+    },
+    "zh-CN": {
+      "badge": "隐私与防骗教育",
+      "siteTitle": "当你的资料不在你手上",
+      "heroSubtitle": "服务供应商发生信息安全事故时，普通用户如何自保？",
+      "intro": "你每天使用的服务，可能保存了你的姓名、电话、地址、身份、付款、健康、位置或使用记录。当服务供应商发生信息安全事故，风险不一定即时出现，也不一定只影响该账户。本测验不针对任何一宗事故，而是通过一般生活情境，帮助你认识资料泄露后的连锁风险，并学习在未来遇到未知情况时，如何冷静查证、保护账户及持续监察。记住五步：认、停、查、守、察。",
+      "prev": "上一题",
+      "next": "下一题",
+      "scoreLabel": "目前得分",
+      "footer": "认．停．查．守．察",
+      "correctLabel": "✅ 正确！",
+      "wrongLabel": "❌ 错误。",
+      "reminderLabel": "⚠️ 自保提醒",
+      "loadError": "❌ 加载题目失败，请稍后再试。",
+      "questionLabel": "第 {current} 题 / 共 {total} 题",
+      "finish": "完成测验",
+      "restart": "重新开始",
+      "resultTitle": "你的结果",
+      "langLabel": "Language / 語言 / 语言",
+      "checkAnswer": "提交答案",
+      "singleLabel": "单选题",
+      "multipleLabel": "多选题",
+      "singleHint": "请选择 1 个最合适的答案。",
+      "multipleHint": "本题可选择多项，需全部选对才算正确。",
+      "selectAtLeastOne": "请先选择至少一个答案。",
+      "scenarioLabelDefault": "情境说明",
+      "answerBeforeNext": "请先回答本题才可进入下一题。",
+      "levelLabel": "奖牌等级",
+      "restartQuiz": "再试一次",
+      "copyLink": "复制测验链接",
+      "copied": "📋 链接已成功复制！",
+      "shareTitle": "分享结果",
+      "shareText": "邀请家人朋友一起测试，看看大家能否冷静应对资料泄露！",
+      "levels": {
+        "perfect": "🥇 金牌・隐私守护者",
+        "pass70": "🥈 银牌・应对有方",
+        "below70": "🥉 铜牌・开始警觉"
+      }
+    },
+    "en": {
+      "badge": "Privacy & Anti-Scam Education",
+      "siteTitle": "When Your Data Is No Longer in Your Hands",
+      "heroSubtitle": "How can everyday users protect themselves when a service provider has a security incident?",
+      "intro": "The services you use every day may store your name, phone number, address, identity, payment, health, location or usage records. When a service provider has a security incident, the risk may not appear immediately and may not affect only that account. This quiz is not about any specific incident. Through everyday scenarios, it helps you understand the chain of risks after a data breach and learn how to verify calmly, protect your accounts and keep monitoring when something unknown happens in future. Remember five steps: Recognise, Pause, Verify, Secure, Monitor.",
+      "prev": "Prev",
+      "next": "Next",
+      "scoreLabel": "Score",
+      "footer": "Recognise • Pause • Verify • Secure • Monitor",
+      "correctLabel": "✅ Correct!",
+      "wrongLabel": "❌ Incorrect.",
+      "reminderLabel": "⚠️ Self-Protection Tip",
+      "loadError": "❌ Failed to load questions. Please try again later.",
+      "questionLabel": "Q {current} of {total}",
+      "finish": "Finish",
+      "restart": "Restart",
+      "resultTitle": "Your Result",
+      "langLabel": "Language / 語言 / 语言",
+      "checkAnswer": "Submit",
+      "singleLabel": "Single Choice",
+      "multipleLabel": "Multiple Choice",
+      "singleHint": "Select the best answer.",
+      "multipleHint": "Select all that apply. All must be correct.",
+      "selectAtLeastOne": "Please select at least one answer.",
+      "scenarioLabelDefault": "Scenario",
+      "answerBeforeNext": "Please answer this question before moving on.",
+      "levelLabel": "Medal Level",
+      "restartQuiz": "Try Again",
+      "copyLink": "Copy Quiz Link",
+      "copied": "📋 Link copied successfully!",
+      "shareTitle": "Share Result",
+      "shareText": "Challenge your family and friends to see who can respond calmly to a data breach!",
+      "levels": {
+        "perfect": "🥇 Gold Medal • Privacy Guardian",
+        "pass70": "🥈 Silver Medal • Calm Responder",
+        "below70": "🥉 Bronze Medal • Becoming Alert"
+      }
+    }
+  },
+  "messages": {
+    "perfect": {
+      "zh-HK": "你不只知道資料外洩的風險，也懂得在未知情況下停下來查證、保護帳戶並持續監察。把「認、停、查、守、察」分享給家人朋友，幫助他們在事故發生時冷靜應對。",
+      "zh-CN": "你不只知道资料泄露的风险，也懂得在未知情况下停下来查证、保护账户并持续监察。把「认、停、查、守、察」分享给家人朋友，帮助他们在事故发生时冷静应对。",
+      "en": "You understand the risks of a data breach and know how to pause, verify, protect your accounts and keep monitoring in uncertain situations. Share “Recognise, Pause, Verify, Secure, Monitor” with family and friends so they can respond calmly if an incident happens."
+    },
+    "pass70": {
+      "zh-HK": "你已掌握大部分重要原則。重溫答錯題目的解說，特別留意真資料詐騙、密碼重用和事故後的持續監察，便能進一步減低風險。",
+      "zh-CN": "你已掌握大部分重要原则。重温答错题目的解说，特别留意真资料诈骗、密码重用和事故后的持续监察，便能进一步减低风险。",
+      "en": "You have mastered most of the key principles. Review the explanations for the questions you missed, especially scams using real personal data, password reuse and continued monitoring after an incident."
+    },
+    "below70": {
+      "zh-HK": "資料外洩的影響往往不是即時或單一的。建議仔細閱讀每題解說，記住：對方知道你的資料，不代表對方是真職員；遇到催促時，先停、先查，再行動。",
+      "zh-CN": "资料泄露的影响往往不是即时或单一的。建议仔细阅读每题解说，记住：对方知道你的资料，不代表对方是真职员；遇到催促时，先停、先查，再行动。",
+      "en": "The effects of a data breach are often neither immediate nor limited to one account. Read each explanation carefully and remember: someone knowing your personal data does not prove they are a genuine staff member. When pressured, pause and verify before acting."
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "資料組合風險",
+        "zh-CN": "资料组合风险",
+        "en": "Combined Data Risk"
+      },
+      "title": {
+        "zh-HK": "沒有外洩密碼，是否就沒有風險？",
+        "zh-CN": "没有泄露密码，是否就没有风险？",
+        "en": "If No Password Was Leaked, Is There No Risk?"
+      },
+      "scenario": {
+        "zh-HK": "某服務供應商公布，事故涉及你的姓名、電話、電郵、地址及服務使用紀錄，但沒有密碼。以下哪個理解最正確？",
+        "zh-CN": "某服务供应商公布，事故涉及你的姓名、电话、电邮、地址及服务使用记录，但没有密码。以下哪个理解最正确？",
+        "en": "A service provider announces that an incident involved your name, phone number, email address, home address and service usage records, but not your password. Which understanding is most correct?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "沒有密碼，壞人甚麼都做不到",
+            "zh-CN": "没有密码，坏人什么都做不到",
+            "en": "Without a password, criminals can do nothing"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "這些資料組合起來，仍可用來冒認、度身訂造詐騙，或嘗試入侵其他帳戶",
+            "zh-CN": "这些资料组合起来，仍可用来冒认、度身订造诈骗，或尝试入侵其他账户",
+            "en": "Combined, this data can still be used for impersonation, tailored scams, or attempts to break into other accounts"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "只要刪除該服務的手機程式，外洩資料便會自動消失",
+            "zh-CN": "只要删除该服务的手机程式，泄露资料便会自动消失",
+            "en": "Deleting the service’s mobile app will make the leaked data disappear automatically"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "只有名人或有錢人才需要擔心",
+            "zh-CN": "只有名人或有钱人才需要担心",
+            "en": "Only celebrities or wealthy people need to worry"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "風險不只來自密碼。姓名、聯絡方法、地址、消費或服務紀錄組合起來，可以令騙局顯得非常真實，也可幫助壞人猜測保安問題、冒認你聯絡機構，或向你的親友行騙。",
+        "zh-CN": "风险不只来自密码。姓名、联络方法、地址、消费或服务记录组合起来，可以令骗局显得非常真实，也可帮助坏人猜测保安问题、冒认你联络机构，或向你的亲友行骗。",
+        "en": "Risk does not come only from passwords. Names, contact details, addresses, purchases and service records can be combined to make scams look highly convincing, help criminals guess security answers, impersonate you when contacting organisations, or deceive your family and friends."
+      },
+      "reminder": {
+        "zh-HK": "不要只問「有沒有密碼」，也要問「外洩的資料拼起來可以做甚麼」。",
+        "zh-CN": "不要只问「有没有密码」，也要问「泄露的资料拼起来可以做什么」。",
+        "en": "Do not only ask, “Was my password leaked?” Also ask, “What can the leaked data do when combined?”"
+      }
+    },
+    {
+      "id": 2,
+      "type": "multiple",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "事故後的連鎖風險",
+        "zh-CN": "事故后的连锁风险",
+        "en": "Chain of Risks After an Incident"
+      },
+      "title": {
+        "zh-HK": "資料外洩後，可能出現甚麼情況？",
+        "zh-CN": "资料泄露后，可能出现什么情况？",
+        "en": "What Could Happen After a Data Breach?"
+      },
+      "scenario": {
+        "zh-HK": "假設你的姓名、電話、地址和一項服務紀錄被外洩。以下哪些是合理需要防範的後續風險？（多選）",
+        "zh-CN": "假设你的姓名、电话、地址和一项服务记录被泄露。以下哪些是合理需要防范的后续风险？（多选）",
+        "en": "Suppose your name, phone number, address and one service record were leaked. Which follow-on risks should you reasonably guard against? (Select all that apply)"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "收到能準確說出你資料的度身訂造詐騙來電或訊息",
+            "zh-CN": "收到能准确说出你资料的度身订造诈骗来电或讯息",
+            "en": "Receiving tailored scam calls or messages that accurately quote your personal data"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "最多只會收到更多廣告，不會有其他影響",
+            "zh-CN": "最多只会收到更多广告，不会有其他影响",
+            "en": "At most, you will receive more advertisements and nothing else will happen"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "有人冒認你聯絡服務機構、銀行或親友",
+            "zh-CN": "有人冒认你联络服务机构、银行或亲友",
+            "en": "Someone impersonating you when contacting a service provider, bank, family member or friend"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "只要不回覆任何訊息，所有風險便會在一星期內消失",
+            "zh-CN": "只要不回复任何讯息，所有风险便会在一星期内消失",
+            "en": "As long as you ignore every message, all risks will disappear within a week"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "外洩資料可能被出售、轉交或與其他資料合併，影響可以延遲出現。即使你沒有即時損失，也應提高警覺，特別留意看似「知道很多內情」的聯絡。",
+        "zh-CN": "泄露资料可能被出售、转交或与其他资料合并，影响可以延迟出现。即使你没有即时损失，也应提高警觉，特别留意看似「知道很多内情」的联络。",
+        "en": "Leaked data may be sold, passed on or combined with other data, and the effects may appear later. Even if you suffer no immediate loss, stay alert, especially to contacts that seem to know a great deal about you."
+      },
+      "reminder": {
+        "zh-HK": "對方知道你的資料，不等於對方是真職員。",
+        "zh-CN": "对方知道你的资料，不等于对方是真职员。",
+        "en": "Someone knowing your data does not prove they are a genuine staff member."
+      }
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "理解供應商公布",
+        "zh-CN": "理解供应商公布",
+        "en": "Understanding Provider Announcements"
+      },
+      "title": {
+        "zh-HK": "「未發現資料被濫用」代表甚麼？",
+        "zh-CN": "「未发现资料被滥用」代表什么？",
+        "en": "What Does “No Evidence of Misuse” Mean?"
+      },
+      "scenario": {
+        "zh-HK": "供應商表示：「暫時未發現資料被濫用的證據。」你應如何理解？",
+        "zh-CN": "供应商表示：「暂时未发现资料被滥用的证据。」你应如何理解？",
+        "en": "A provider says: “We have not found evidence that the data has been misused.” How should you interpret this?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "已證明資料從未被壞人取得",
+            "zh-CN": "已证明资料从未被坏人取得",
+            "en": "It proves criminals never obtained the data"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "已證明未來不會有人利用這些資料",
+            "zh-CN": "已证明未来不会有人利用这些资料",
+            "en": "It proves nobody will use the data in future"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "用戶毋須採取任何保護措施",
+            "zh-CN": "用户无须采取任何保护措施",
+            "en": "Users do not need to take any protective action"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "這只是目前調查結果，仍有未知之處，用戶應按涉及資料採取合理防護",
+            "zh-CN": "这只是目前调查结果，仍有未知之处，用户应按涉及资料采取合理防护",
+            "en": "It is only the current investigation finding. Unknowns remain, so users should take reasonable precautions based on the data involved"
+          },
+          "correct": true
+        }
+      ],
+      "explanation": {
+        "zh-HK": "「未發現」不等於「沒有發生」。調查可能仍在進行，資料也可能在較後時間才被利用。正確做法不是恐慌，而是按資料種類更改密碼、啟用多重驗證、留意異常活動，並跟進供應商更新。",
+        "zh-CN": "「未发现」不等于「没有发生」。调查可能仍在进行，资料也可能在较后时间才被利用。正确做法不是恐慌，而是按资料种类更改密码、启用多重验证、留意异常活动，并跟进供应商更新。",
+        "en": "“Not found” does not mean “did not happen”. The investigation may still be under way, and the data may be used later. Do not panic; instead, change passwords where appropriate, enable multi-factor authentication, watch for unusual activity and follow the provider’s updates."
+      },
+      "reminder": {
+        "zh-HK": "把「未發現」理解為「暫時未知」，不要理解為「絕對安全」。",
+        "zh-CN": "把「未发现」理解为「暂时未知」，不要理解为「绝对安全」。",
+        "en": "Treat “not found” as “not yet known”, not as “completely safe”."
+      }
+    },
+    {
+      "id": 4,
+      "type": "multiple",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "密碼重用",
+        "zh-CN": "密码重用",
+        "en": "Password Reuse"
+      },
+      "title": {
+        "zh-HK": "一個帳戶出事，其他帳戶要處理嗎？",
+        "zh-CN": "一个账户出事，其他账户要处理吗？",
+        "en": "If One Account Is Affected, What About the Others?"
+      },
+      "scenario": {
+        "zh-HK": "某網站公布用戶電郵和密碼資料可能外洩。你在其他網站亦使用相同或非常相似的密碼。以下哪些做法正確？（多選）",
+        "zh-CN": "某网站公布用户电邮和密码资料可能泄露。你在其他网站亦使用相同或非常相似的密码。以下哪些做法正确？（多选）",
+        "en": "A website announces that users’ email addresses and passwords may have been leaked. You use the same or a very similar password on other websites. Which actions are correct? (Select all that apply)"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "只更改出事網站的密碼便足夠",
+            "zh-CN": "只更改出事网站的密码便足够",
+            "en": "Changing only the affected website’s password is enough"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "所有使用相同或相似密碼的帳戶，都應改用各自獨立的新密碼",
+            "zh-CN": "所有使用相同或相似密码的账户，都应改用各自独立的新密码",
+            "en": "Every account using the same or a similar password should be changed to its own unique password"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "等到有人成功登入其他帳戶後才處理",
+            "zh-CN": "等到有人成功登入其他账户后才处理",
+            "en": "Wait until someone successfully signs in to another account before acting"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "為重要帳戶啟用多重驗證或通行密鑰（passkey）",
+            "zh-CN": "为重要账户启用多重验证或通行密钥（passkey）",
+            "en": "Enable multi-factor authentication or a passkey for important accounts"
+          },
+          "correct": true
+        }
+      ],
+      "explanation": {
+        "zh-HK": "壞人會把外洩的電郵和密碼，自動嘗試登入其他服務。只改出事帳戶並不足夠。電郵、銀行、社交平台及雲端儲存等重要帳戶，應優先使用獨立密碼和多重驗證。",
+        "zh-CN": "坏人会把泄露的电邮和密码，自动尝试登入其他服务。只改出事账户并不足够。电邮、银行、社交平台及云端储存等重要账户，应优先使用独立密码和多重验证。",
+        "en": "Criminals automatically try leaked email addresses and passwords on other services. Changing only the affected account is not enough. Important accounts such as email, banking, social media and cloud storage should be prioritised for unique passwords and multi-factor authentication."
+      },
+      "reminder": {
+        "zh-HK": "一個密碼走天涯，一次外洩可牽連多個帳戶。",
+        "zh-CN": "一个密码走天涯，一次泄露可牵连多个账户。",
+        "en": "One password used everywhere can turn one breach into many compromised accounts."
+      }
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "真資料詐騙",
+        "zh-CN": "真资料诈骗",
+        "en": "Scams Using Real Data"
+      },
+      "title": {
+        "zh-HK": "對方說得出你的真實資料，可以相信嗎？",
+        "zh-CN": "对方说得出你的真实资料，可以相信吗？",
+        "en": "Can You Trust Someone Who Knows Your Real Data?"
+      },
+      "scenario": {
+        "zh-HK": "你收到來電，對方準確說出你的姓名、電話和最近使用某項服務的紀錄，自稱職員，要求你按指示處理「帳戶異常」。你應該怎樣做？",
+        "zh-CN": "你收到来电，对方准确说出你的姓名、电话和最近使用某项服务的记录，自称职员，要求你按指示处理「账户异常」。你应该怎样做？",
+        "en": "You receive a call from someone who accurately states your name, phone number and recent use of a service. They claim to be a staff member and ask you to follow instructions to deal with an “account problem”. What should you do?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "對方知道真實紀錄，應該是真職員，照指示處理",
+            "zh-CN": "对方知道真实记录，应该是真职员，照指示处理",
+            "en": "They know real records, so they must be genuine staff. Follow their instructions"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "要求對方先說出更多個人資料，說得越多越可信",
+            "zh-CN": "要求对方先说出更多个人资料，说得越多越可信",
+            "en": "Ask them to reveal more personal data; the more they know, the more trustworthy they are"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "先結束通話，不用對方提供的電話或連結，自行經官方網站、官方程式或卡背電話查證",
+            "zh-CN": "先结束通话，不用对方提供的电话或链接，自行经官方网站、官方程式或卡背电话查证",
+            "en": "End the call. Do not use the number or link they provided; verify independently through the official website, official app or the number on the back of your card"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "把一次性驗證碼讀給對方，以證明自己是帳戶持有人",
+            "zh-CN": "把一次性验证码读给对方，以证明自己是账户持有人",
+            "en": "Read out a one-time verification code to prove you are the account holder"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "真實資料可能來自外洩、公開資訊或其他渠道。查證必須獨立於聯絡你的人：不要回撥對方提供的號碼，也不要點擊訊息內的連結。",
+        "zh-CN": "真实资料可能来自泄露、公开信息或其他渠道。查证必须独立于联络你的人：不要回拨对方提供的号码，也不要点击讯息内的链接。",
+        "en": "Real data may come from a breach, public information or another source. Verification must be independent of the person contacting you: do not call back the number they supplied or click links in their message."
+      },
+      "reminder": {
+        "zh-HK": "資料是真的，不代表聯絡你的人是真的。",
+        "zh-CN": "资料是真的，不代表联络你的人是真的。",
+        "en": "Real data does not prove that the person contacting you is genuine."
+      }
+    },
+    {
+      "id": 6,
+      "type": "multiple",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "驗證碼與登入批准",
+        "zh-CN": "验证码与登入批准",
+        "en": "Verification Codes and Sign-In Approvals"
+      },
+      "title": {
+        "zh-HK": "突然收到登入驗證要求，怎樣處理？",
+        "zh-CN": "突然收到登入验证要求，怎样处理？",
+        "en": "What If You Suddenly Receive a Sign-In Request?"
+      },
+      "scenario": {
+        "zh-HK": "你沒有登入任何帳戶，卻突然收到一次性驗證碼，或手機彈出「批准登入」要求。以下哪些做法正確？（多選）",
+        "zh-CN": "你没有登入任何账户，却突然收到一次性验证码，或手机弹出「批准登入」要求。以下哪些做法正确？（多选）",
+        "en": "You are not signing in to any account, but suddenly receive a one-time code or a phone prompt asking you to approve a sign-in. Which actions are correct? (Select all that apply)"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "如果不是自己發起，拒絕批准，並不要把驗證碼告訴任何人",
+            "zh-CN": "如果不是自己发起，拒绝批准，并不要把验证码告诉任何人",
+            "en": "If you did not start it, deny the request and do not tell anyone the verification code"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "批准一次，令提示停止出現",
+            "zh-CN": "批准一次，令提示停止出现",
+            "en": "Approve it once so the prompts stop"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "把驗證碼讀給自稱職員的人，讓對方取消登入",
+            "zh-CN": "把验证码读给自称职员的人，让对方取消登入",
+            "en": "Read the code to someone claiming to be staff so they can cancel the sign-in"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "自行開啟官方程式或網站，檢查登入紀錄、保安設定及復原電郵／電話有否被更改",
+            "zh-CN": "自行开启官方程式或网站，检查登入记录、保安设定及复原电邮／电话有否被更改",
+            "en": "Open the official app or website yourself and check sign-in activity, security settings, and whether the recovery email or phone number has been changed"
+          },
+          "correct": true
+        }
+      ],
+      "explanation": {
+        "zh-HK": "突然出現的驗證要求，可能代表有人已取得你的密碼，正在嘗試登入。切勿為了停止騷擾而批准。除了更改密碼，也要檢查帳戶的復原方法、已登入裝置和轉寄／授權設定。",
+        "zh-CN": "突然出现的验证要求，可能代表有人已取得你的密码，正在尝试登入。切勿为了停止骚扰而批准。除了更改密码，也要检查账户的复原方法、已登入装置和转寄／授权设定。",
+        "en": "An unexpected verification request may mean someone has your password and is trying to sign in. Never approve it just to stop the prompts. Besides changing your password, check recovery methods, signed-in devices and forwarding or authorisation settings."
+      },
+      "reminder": {
+        "zh-HK": "驗證碼是鑰匙，不是向職員證明身份的資料。",
+        "zh-CN": "验证码是钥匙，不是向职员证明身份的资料。",
+        "en": "A verification code is a key, not proof of identity to give to staff."
+      }
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "身份及敏感資料",
+        "zh-CN": "身份及敏感资料",
+        "en": "Identity and Sensitive Data"
+      },
+      "title": {
+        "zh-HK": "身份證明或敏感資料外洩，為何特別嚴重？",
+        "zh-CN": "身份证明或敏感资料泄露，为何特别严重？",
+        "en": "Why Is Identity or Sensitive Data Especially Serious?"
+      },
+      "scenario": {
+        "zh-HK": "某服務涉及你的身份證明資料、出生日期、地址，以及健康、家庭或位置等敏感紀錄。最需要理解的風險是甚麼？",
+        "zh-CN": "某服务涉及你的身份证明资料、出生日期、地址，以及健康、家庭或位置等敏感记录。最需要理解的风险是什么？",
+        "en": "A service holds your identity document details, date of birth, address, and sensitive records such as health, family or location information. What is the most important risk to understand?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "這些資料較難更改，配合其他資料後，可能被用來冒認身份、申請服務、更改聯絡方法，或進行勒索和滋擾",
+            "zh-CN": "这些资料较难更改，配合其他资料后，可能被用来冒认身份、申请服务、更改联络方法，或进行勒索和滋扰",
+            "en": "This data is difficult to change. Combined with other information, it may be used to impersonate you, apply for services, change contact details, or support extortion and harassment"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "只要沒有銀行密碼，這些資料沒有實際用途",
+            "zh-CN": "只要没有银行密码，这些资料没有实际用途",
+            "en": "Without a bank password, this data has no practical use"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "身份證明資料外洩後，換一張新證便可令舊資料完全失效",
+            "zh-CN": "身份证明资料泄露后，换一张新证便可令旧资料完全失效",
+            "en": "After identity data leaks, getting a replacement document makes all the old data useless"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "敏感資料只會影響私隱感覺，不會造成現實損失",
+            "zh-CN": "敏感资料只会影响隐私感觉，不会造成现实损失",
+            "en": "Sensitive data only affects your sense of privacy and cannot cause real-world loss"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "密碼可以更改，但出生日期、身份資料和個人經歷往往不能。敏感資料亦可能暴露你的行蹤、家庭狀況或弱點。應留意陌生申請、帳戶更改通知和異常聯絡，必要時聯絡相關機構查詢及要求加強核實。",
+        "zh-CN": "密码可以更改，但出生日期、身份资料和个人经历往往不能。敏感资料亦可能暴露你的行踪、家庭状况或弱点。应留意陌生申请、账户更改通知和异常联络，必要时联络相关机构查询及要求加强核实。",
+        "en": "Passwords can be changed, but dates of birth, identity details and personal history often cannot. Sensitive data may also expose your movements, family circumstances or vulnerabilities. Watch for unfamiliar applications, account-change notices and unusual contacts, and ask relevant organisations for stronger verification when necessary."
+      },
+      "reminder": {
+        "zh-HK": "越難更改的資料，越需要長期監察。",
+        "zh-CN": "越难更改的资料，越需要长期监察。",
+        "en": "The harder data is to change, the longer it needs monitoring."
+      }
+    },
+    {
+      "id": 8,
+      "type": "multiple",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "財務資料",
+        "zh-CN": "财务资料",
+        "en": "Financial Data"
+      },
+      "title": {
+        "zh-HK": "付款資料可能外洩，應做甚麼？",
+        "zh-CN": "付款资料可能泄露，应做什么？",
+        "en": "What If Payment Data May Have Been Leaked?"
+      },
+      "scenario": {
+        "zh-HK": "供應商通知，你的信用卡或銀行付款資料可能涉及事故。以下哪些做法正確？（多選）",
+        "zh-CN": "供应商通知，你的信用卡或银行付款资料可能涉及事故。以下哪些做法正确？（多选）",
+        "en": "A provider notifies you that your credit card or bank payment data may be involved in an incident. Which actions are correct? (Select all that apply)"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "等月結單寄到後才一次過檢查",
+            "zh-CN": "等月结单寄到后才一次过检查",
+            "en": "Wait for the monthly statement before checking everything"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "盡快經官方渠道聯絡銀行或發卡機構，查詢凍結、換卡或加強監察",
+            "zh-CN": "尽快经官方渠道联络银行或发卡机构，查询冻结、换卡或加强监察",
+            "en": "Contact your bank or card issuer promptly through official channels to ask about freezing, replacing the card or increasing monitoring"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "開啟交易通知，保留供應商通知和可疑交易紀錄",
+            "zh-CN": "开启交易通知，保留供应商通知和可疑交易记录",
+            "en": "Turn on transaction alerts and keep the provider’s notice and records of suspicious transactions"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "把完整卡號、到期日和保安碼傳給自稱客服的人核對",
+            "zh-CN": "把完整卡号、到期日和保安码传给自称客服的人核对",
+            "en": "Send the full card number, expiry date and security code to someone claiming to be customer service for checking"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "財務風險需要盡快處理。銀行或發卡機構可按情況凍結或更換付款工具，並協助處理未授權交易。不要向主動聯絡你的人提供完整付款資料或驗證碼。",
+        "zh-CN": "财务风险需要尽快处理。银行或发卡机构可按情况冻结或更换付款工具，并协助处理未授权交易。不要向主动联络你的人提供完整付款资料或验证码。",
+        "en": "Financial risk needs prompt action. Your bank or card issuer can freeze or replace the payment method where appropriate and help with unauthorised transactions. Do not give full payment details or verification codes to someone who contacted you first."
+      },
+      "reminder": {
+        "zh-HK": "涉及金錢時，先找銀行，不要先相信來電者。",
+        "zh-CN": "涉及金钱时，先找银行，不要先相信来电者。",
+        "en": "When money is involved, contact your bank first; do not trust the caller first."
+      }
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "已經點擊或輸入資料",
+        "zh-CN": "已经点击或输入资料",
+        "en": "After Clicking or Entering Data"
+      },
+      "title": {
+        "zh-HK": "如果已經中招，第一步是甚麼？",
+        "zh-CN": "如果已经中招，第一步是什么？",
+        "en": "If You Have Already Been Caught, What Comes First?"
+      },
+      "scenario": {
+        "zh-HK": "事故後你收到一封看似官方的訊息，點擊連結並輸入了帳戶密碼，之後才覺得可疑。以下哪個處理最合適？",
+        "zh-CN": "事故后你收到一封看似官方的讯息，点击链接并输入了账户密码，之后才觉得可疑。以下哪个处理最合适？",
+        "en": "After an incident, you receive an official-looking message, click the link and enter your account password, then realise it may be suspicious. Which response is most appropriate?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "刪除訊息，當作沒有發生，觀察幾天",
+            "zh-CN": "删除讯息，当作没有发生，观察几天",
+            "en": "Delete the message, pretend nothing happened and wait a few days"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "再登入同一連結，看看網站是否正常",
+            "zh-CN": "再登入同一链接，看看网站是否正常",
+            "en": "Use the same link again to see whether the website looks normal"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "立即用另一部可信裝置更改密碼、撤銷其他登入和啟用多重驗證；如涉及財務資料，聯絡銀行，並保留證據及按需要報案／求助",
+            "zh-CN": "立即用另一部可信装置更改密码、撤销其他登入和启用多重验证；如涉及财务资料，联络银行，并保留证据及按需要报案／求助",
+            "en": "Immediately use another trusted device to change the password, revoke other sessions and enable multi-factor authentication. If financial data is involved, contact your bank, preserve evidence and report or seek help as needed"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "把密碼傳給朋友，請朋友幫忙登入檢查",
+            "zh-CN": "把密码传给朋友，请朋友帮忙登入检查",
+            "en": "Send the password to a friend and ask them to sign in and check"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "越早截斷帳戶存取，損失越有機會受控。若曾輸入銀行或付款資料，應立即聯絡銀行或發卡機構；如懷疑受騙，可致電警方「防騙易」熱線 18222 求助。保留訊息、網址、交易和通話紀錄，有助跟進。",
+        "zh-CN": "越早截断账户存取，损失越有机会受控。若曾输入银行或付款资料，应立即联络银行或发卡机构；如怀疑受骗，可致电警方「防骗易」热线 18222 求助。保留讯息、网址、交易和通话记录，有助跟进。",
+        "en": "The sooner you cut off account access, the better the chance of containing the loss. If you entered bank or payment data, contact your bank or card issuer immediately. If you suspect fraud in Hong Kong, you can call the Police Anti-Scam Helpline on 18222. Keep messages, URLs, transaction records and call details to support follow-up."
+      },
+      "reminder": {
+        "zh-HK": "中招不可恥，拖延處理才最危險。",
+        "zh-CN": "中招不可耻，拖延处理才最危险。",
+        "en": "Being caught is nothing to be ashamed of; delaying action is the real danger."
+      }
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "向供應商查問",
+        "zh-CN": "向供应商查问",
+        "en": "Questions for the Provider"
+      },
+      "title": {
+        "zh-HK": "收到事故通知，應該問甚麼？",
+        "zh-CN": "收到事故通知，应该问什么？",
+        "en": "What Should You Ask After an Incident Notice?"
+      },
+      "scenario": {
+        "zh-HK": "供應商只發出一封簡短通知，說「部分用戶資料可能受影響」。以下哪組問題最有助你判斷風險？",
+        "zh-CN": "供应商只发出一封简短通知，说「部分用户资料可能受影响」。以下哪组问题最有助你判断风险？",
+        "en": "A provider sends only a brief notice saying “some user data may have been affected”. Which set of questions best helps you judge the risk?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "涉及哪些資料和時間範圍？密碼或付款資料有否受影響？供應商已採取甚麼措施？用戶現在要做甚麼？有甚麼支援和更新渠道？",
+            "zh-CN": "涉及哪些资料和时间范围？密码或付款资料有否受影响？供应商已采取什么措施？用户现在要做什么？有什么支援和更新渠道？",
+            "en": "What data and time period were involved? Were passwords or payment data affected? What has the provider done? What should users do now? What support and update channels are available?"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "公司股價會否下跌？",
+            "zh-CN": "公司股价会否下跌？",
+            "en": "Will the company’s share price fall?"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "其他用戶的姓名和電話是甚麼？",
+            "zh-CN": "其他用户的姓名和电话是什么？",
+            "en": "What are the other users’ names and phone numbers?"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "能否保證未來永遠不會再發生事故？",
+            "zh-CN": "能否保证未来永远不会再发生事故？",
+            "en": "Can you guarantee an incident will never happen again?"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "有用的事故通知應說明資料種類、影響範圍、已知和未知事項、已採取的措施，以及用戶需要採取的行動。若資料含糊，應經官方渠道追問，並保存通知作紀錄。",
+        "zh-CN": "有用的事故通知应说明资料种类、影响范围、已知和未知事项、已采取的措施，以及用户需要采取的行动。若资料含糊，应经官方渠道追问，并保存通知作记录。",
+        "en": "A useful incident notice should explain the types of data, scope of impact, what is known and unknown, measures already taken, and actions users should take. If the information is vague, follow up through official channels and keep the notice for your records."
+      },
+      "reminder": {
+        "zh-HK": "不要只接受「我們非常重視私隱」，要問清楚與你有關的事實。",
+        "zh-CN": "不要只接受「我们非常重视隐私」，要问清楚与你有关的事实。",
+        "en": "Do not settle for “we take privacy seriously”; ask for the facts that affect you."
+      }
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "AI 冒認與家人求助",
+        "zh-CN": "AI 冒认与家人求助",
+        "en": "AI Impersonation and Family Emergencies"
+      },
+      "title": {
+        "zh-HK": "聲音和樣貌都像家人，是否足夠證明身份？",
+        "zh-CN": "声音和样貌都像家人，是否足够证明身份？",
+        "en": "Is a Familiar Voice and Face Enough Proof?"
+      },
+      "scenario": {
+        "zh-HK": "你收到一段語音或視像訊息，對方看似家人，說自己遇到緊急事故，要求立即轉帳，並叫你不要聯絡其他人。以下哪個做法最安全？",
+        "zh-CN": "你收到一段语音或视像讯息，对方看似家人，说自己遇到紧急事故，要求立即转账，并叫你不要联络其他人。以下哪个做法最安全？",
+        "en": "You receive a voice or video message from someone who looks and sounds like a family member. They say they are in an emergency, ask you to transfer money immediately and tell you not to contact anyone else. Which action is safest?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "聲音和樣貌都很像，應該立即轉帳",
+            "zh-CN": "声音和样貌都很像，应该立即转账",
+            "en": "The voice and face look right, so transfer the money immediately"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "要求對方說出你的電話和地址，答對便可相信",
+            "zh-CN": "要求对方说出你的电话和地址，答对便可相信",
+            "en": "Ask them to state your phone number and address; if correct, trust them"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "先轉一小筆金額測試",
+            "zh-CN": "先转一小笔金额测试",
+            "en": "Transfer a small amount first as a test"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "暫停轉帳，用平日已知的號碼或其他獨立渠道聯絡家人，並可預先約定家庭暗號",
+            "zh-CN": "暂停转账，用平日已知的号码或其他独立渠道联络家人，并可预先约定家庭暗号",
+            "en": "Pause the transfer, contact the family member through a number you already know or another independent channel, and consider agreeing on a family code word in advance"
+          },
+          "correct": true
+        }
+      ],
+      "explanation": {
+        "zh-HK": "外洩的相片、語音和個人資料，可能被用來製作更逼真的冒認內容。緊急、保密和催促轉帳都是警號。獨立回撥和家庭暗號，比單靠聲音或樣貌可靠。",
+        "zh-CN": "泄露的相片、语音和个人资料，可能被用来制作更逼真的冒认内容。紧急、保密和催促转账都是警号。独立回拨和家庭暗号，比单靠声音或样貌可靠。",
+        "en": "Leaked photos, voice recordings and personal data may be used to create more convincing impersonations. Urgency, secrecy and pressure to transfer money are warning signs. Calling back independently and using a family code word are more reliable than voice or appearance alone."
+      },
+      "reminder": {
+        "zh-HK": "越催你立即付款，越要先停下來查證。",
+        "zh-CN": "越催你立即付款，越要先停下来查证。",
+        "en": "The more someone pressures you to pay immediately, the more important it is to pause and verify."
+      }
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "presentation": "classic",
+      "category": {
+        "zh-HK": "長遠自保習慣",
+        "zh-CN": "长远自保习惯",
+        "en": "Long-Term Self-Protection Habits"
+      },
+      "title": {
+        "zh-HK": "面對未來未知事故，哪套習慣最全面？",
+        "zh-CN": "面对未来未知事故，哪套习惯最全面？",
+        "en": "Which Habits Best Prepare You for Unknown Future Incidents?"
+      },
+      "scenario": {
+        "zh-HK": "你無法控制所有服務供應商是否發生事故。以下哪套日常習慣最能減低未來影響？",
+        "zh-CN": "你无法控制所有服务供应商是否发生事故。以下哪套日常习惯最能减低未来影响？",
+        "en": "You cannot control whether every service provider will have an incident. Which set of everyday habits best reduces future impact?"
+      },
+      "options": [
+        {
+          "text": {
+            "zh-HK": "所有帳戶使用同一組容易記的密碼，方便管理",
+            "zh-CN": "所有账户使用同一组容易记的密码，方便管理",
+            "en": "Use one easy-to-remember password for every account for convenience"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "只提供必要資料；重要帳戶使用獨立密碼、密碼管理器、多重驗證或通行密鑰；刪除不再使用的帳戶；定期更新裝置和檢視授權；重要文件另作備份",
+            "zh-CN": "只提供必要资料；重要账户使用独立密码、密码管理器、多重验证或通行密钥；删除不再使用的账户；定期更新装置和检视授权；重要文件另作备份",
+            "en": "Provide only necessary data; use unique passwords, a password manager, multi-factor authentication or passkeys for important accounts; delete unused accounts; update devices and review permissions regularly; keep separate backups of important documents"
+          },
+          "correct": true
+        },
+        {
+          "text": {
+            "zh-HK": "不使用任何網上服務，便完全沒有私隱風險",
+            "zh-CN": "不使用任何网上服务，便完全没有隐私风险",
+            "en": "Avoid all online services and there will be no privacy risk at all"
+          },
+          "correct": false
+        },
+        {
+          "text": {
+            "zh-HK": "把所有身份和財務文件照片放在同一個未加密相簿，方便隨時查看",
+            "zh-CN": "把所有身份和财务文件照片放在同一个未加密相簿，方便随时查看",
+            "en": "Keep photos of all identity and financial documents in one unencrypted album for easy access"
+          },
+          "correct": false
+        }
+      ],
+      "explanation": {
+        "zh-HK": "自保不是追求零風險，而是減少交出的資料、分隔不同帳戶、提高登入門檻，並確保服務中斷或帳戶被鎖時仍有備份和替代方法。這樣即使未來出現未知事故，影響也較容易受控。",
+        "zh-CN": "自保不是追求零风险，而是减少交出的资料、分隔不同账户、提高登入门槛，并确保服务中断或账户被锁时仍有备份和替代方法。这样即使未来出现未知事故，影响也较容易受控。",
+        "en": "Self-protection is not about achieving zero risk. It means sharing less data, separating accounts, making sign-in harder to abuse, and keeping backups and alternatives if a service fails or an account is locked. Then, even if an unknown incident happens in future, the impact is easier to contain."
+      },
+      "reminder": {
+        "zh-HK": "你不能保證永遠不出事，但可以令一次事故難以擴散。",
+        "zh-CN": "你不能保证永远不出事，但可以令一次事故难以扩散。",
+        "en": "You cannot guarantee nothing will ever go wrong, but you can make one incident harder to spread."
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 :root {
   --ink: #15313f;
   --ink-soft: #35515e;
-  --page-bg: #173f50;
+  --page-bg: #4a2c4a;
   --card: rgba(247, 251, 250, 0.96);
   --card-solid: #f7fbfa;
   --teal: #2f7f83;
@@ -14,7 +14,7 @@
   --green: #3f866d;
   --purple: #756aa5;
   --grey: #e9f0f1;
-  --border: #234b59;
+  --border: #5b3a5e;
   --shadow: 0 14px 36px rgba(6, 27, 37, 0.35);
   --radius: 20px;
 }
@@ -36,7 +36,7 @@ body {
   font-family: Arial, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
   background-color: var(--page-bg);
   background-image:
-    linear-gradient(rgba(10, 42, 55, 0.54), rgba(10, 42, 55, 0.54)),
+    linear-gradient(rgba(74, 44, 74, 0.22), rgba(74, 44, 74, 0.22)),
     url("../img/background420x420.jpg");
   background-repeat: repeat, repeat;
   background-position: 0 0, 0 0;
@@ -51,7 +51,7 @@ body {
   padding: 28px;
   overflow: hidden;
   background: var(--card);
-  border: 2px solid rgba(35, 75, 89, 0.9);
+  border: 2px solid rgba(91, 58, 94, 0.9);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   backdrop-filter: blur(3px);

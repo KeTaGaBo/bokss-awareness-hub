@@ -230,6 +230,16 @@ async function generateShareCardBlob() {
     149
   );
 
+  // BOKSS logo, top-right, aligned with the tag row
+  try {
+    const logoImg = new Image();
+    logoImg.src = "/ITD_Logo.png";
+    await waitImageLoaded(logoImg);
+    drawImageContain(ctx, logoImg, 660, 104, 300, 72);
+  } catch (error) {
+    console.warn("Logo image load failed; share card will be generated without it.", error);
+  }
+
   // title
   const title = getUIText("siteTitle");
   const isEnglish = AppState.currentLang === "en";

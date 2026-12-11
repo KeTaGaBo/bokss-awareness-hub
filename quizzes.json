@@ -1,5 +1,24 @@
 [
   {
+    "id": "blackOct2026_202612",
+    "title": {
+      "zh-HK": "當你的資料不在你手上",
+      "zh-CN": "当你的资料不在你手上",
+      "en": "When Your Data Is No Longer in Your Hands"
+    },
+    "description": {
+      "zh-HK": "服務供應商發生資安事故時，普通用戶如何自保？",
+      "zh-CN": "服务供应商发生信息安全事故时，普通用户如何自保？",
+      "en": "How can everyday users protect themselves when a service provider has a security incident?"
+    },
+    "path": "/blackOct2026_202612/",
+    "status": "active",
+    "lastModified": {
+      "iso": "2026-12-11T17:59:46+08:00",
+      "display": "2026-12"
+    }
+  },
+  {
     "id": "fraud_202608",
     "title": {
       "zh-HK": "回報是真的，投資就是真的嗎？",
